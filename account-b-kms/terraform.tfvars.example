@@ -1,0 +1,15 @@
+# Example Terraform variables for Account B (KMS Key Owner)
+# Copy this file to terraform.tfvars and fill in your values
+
+# AWS region for the KMS key (must match OpenSearch region)
+aws_region = "us-east-1"
+
+# The AWS Account ID that will use this KMS key for OpenSearch Serverless
+# Replace with your actual Account A ID
+consumer_account_id = "123456789012"
+
+# Alias for the KMS key
+key_alias = "opensearch-serverless-cross-account"
+
+# Number of days before the key is deleted after destruction
+key_deletion_window = 7

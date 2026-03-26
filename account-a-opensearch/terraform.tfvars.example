@@ -1,0 +1,22 @@
+# Example Terraform variables for Account A (OpenSearch Serverless Consumer)
+# Copy this file to terraform.tfvars and fill in your values
+
+# AWS region (must match KMS key region)
+aws_region = "us-east-1"
+
+# ARN of the KMS key from Account B
+# Get this from the output of the Account B Terraform apply
+kms_key_arn = "arn:aws:kms:us-east-1:ACCOUNT_B_ID:key/key-id-here"
+
+# Name for the OpenSearch Serverless collection
+collection_name = "cross-account-kms-demo"
+
+# Type of collection: SEARCH, TIMESERIES, or VECTORSEARCH
+collection_type = "SEARCH"
+
+# Optional: List of IAM principal ARNs for data access
+# If empty, defaults to the current caller
+# allowed_principal_arns = [
+#   "arn:aws:iam::123456789012:role/MyRole",
+#   "arn:aws:iam::123456789012:user/MyUser"
+# ]
